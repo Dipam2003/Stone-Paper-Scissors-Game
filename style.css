@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+body {
+    background-color:blueviolet;
+}
+
+h1 {
+    background-color: #081b31;
+    color:powderblue;
+    height: 5rem;
+    line-height: 5rem; /* To center the paragraph from all sides */
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    object-fit: cover; /* To fit the image object properly into the div */
+    border-radius: 25%; /* To Round the image */
+}
+
+.choice {
+    height: 165px;
+    width: 165px;
+    border-radius: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.choice:hover {
+    /*opacity: 0.5;  To blur the image */
+    cursor: pointer; /* Change the cursor to pointer */
+    background-color: #081b31;
+}
+
+    
+.choices {
+    display: flex; /* Arrange all elements in same line */
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 5rem; /* Move items from top */
+}
+
+.score-board {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    gap: 5rem;
+    margin-top: 2.5rem;
+}
+
+#user-score, #comp-score {
+    font-size: 5rem;
+}
+
+#msg {
+    background-color: #081b31;
+    color: powderblue;
+    height: 3rem;
+    line-height: 3rem;
+    font-size: 1.5rem;
+    display: inline; /* Resize the div according to the text size */
+    padding: 0.7rem; /* Increase the div size */
+    border-radius: 1rem;
+}
+
+.msg-container {
+    margin-top: 1.5rem;
+}
